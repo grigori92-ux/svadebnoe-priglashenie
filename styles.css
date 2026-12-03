@@ -209,6 +209,8 @@ button, input, textarea { font: inherit; color: inherit; }
   outline: none; border-bottom-color: var(--accent);
 }
 .field input[aria-invalid="true"] { border-bottom-color: #b4553f; }
+fieldset.field { border: 0; padding: 0; margin: 0; min-width: 0; }
+fieldset.field legend { padding: 0; }
 
 .choice { display: flex; gap: var(--s2); flex-wrap: wrap; }
 .chip {
