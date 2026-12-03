@@ -1,0 +1,5 @@
+﻿*.log
+srv.log
+srv.err
+_src/
+.DS_Store
