@@ -5,7 +5,7 @@
   document.documentElement.classList.add('js');
 
   /* ── Таймер до свадьбы ─────────────────────────────────── */
-  const TARGET = new Date('2026-09-12T16:00:00+03:00').getTime();
+  const TARGET = new Date('2027-09-12T16:00:00+03:00').getTime();
   const el = {
     d: document.getElementById('cd-d'),
     h: document.getElementById('cd-h'),
